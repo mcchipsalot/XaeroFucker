@@ -1,2 +1,1 @@
-# XaeroFucker
-Disable unfair advantages in Xaero's map mods
+Sends special chat codes to connecting clients that force [Xaero's Worldmap](modrinth.com/mod/xaeros-world-map) and [Xaero's Minimap](mondrinth.com/mod/xaeros-minimap) to disable entityradar and cavemode (except in nether, cause who wants to see a bedrock roof all the time). Built for use on the [HeartBenders](https://discord.gg/3B9T98cZFk) minecraft server.
